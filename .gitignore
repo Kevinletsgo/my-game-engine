@@ -1,0 +1,24 @@
+# Visual Studio
+.vs/
+
+# Build outputs
+Debug/
+Release/
+x64/
+x86/
+out/
+build/
+
+# Visual Studio user files
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+
+# OS
+Thumbs.db
